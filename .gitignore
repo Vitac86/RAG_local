@@ -1,0 +1,34 @@
+# Local data, SQL exports and private documents
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.env
+.env*
+/data/
+/LocalRAG/
+/Schema/
+/Sources/
+/models/
+/documents/
+/backups/
+*.zip
+*.sql
+!app/Demo/client_query.sql
+!app/SQL/Schema_SQL_Server.sql
+# Python and local builds
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.exe
+*.o
+*.obj
+*.spec
+*.tmp
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
