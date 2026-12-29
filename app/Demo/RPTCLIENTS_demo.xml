@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MICEX_DOC>
+  <RPTCLIENTS ReportDate="2026-12-24" FirmName="Учебный брокер">
+    <CLIENTS UniClientCode="CL-101" Status="Учебный">
+      <CLIENT_MARKETS ClientCode="CL-101" MarketId="FOND" DateOpen="2026-12-12"/>
+      <CLIENT_MARKETS ClientCode="CL-101" MarketId="FORTS" DateOpen="2026-12-14"/>
+    </CLIENTS>
+    <CLIENTS UniClientCode="CL-102" Status="Учебный">
+      <CLIENT_MARKETS ClientCode="CL-102" MarketId="FOND" DateOpen="2026-12-14"/>
+    </CLIENTS>
+  </RPTCLIENTS>
+</MICEX_DOC>

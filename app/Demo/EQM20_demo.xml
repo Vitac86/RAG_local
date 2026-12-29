@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MICEX_DOC>
+  <EQM20 ReportDate="2026-12-24" FirmName="Учебный брокер">
+    <FIRM FirmID="DEMO">
+      <INFO InfoType="Демонстрационные счета">
+        <BANKACC BankAccId="DEMO001" SegrClientCode="CL-101">
+          <TRDACC>
+            <RECORDS CurrencyId="RUR" RealAccount="TEST-001-R" ClearingCenterName="Учебный центр"/>
+            <RECORDS CurrencyId="CNY" RealAccount="TEST-001-C" ClearingCenterName="Учебный центр"/>
+          </TRDACC>
+        </BANKACC>
+        <BANKACC BankAccId="DEMO002" SegrClientCode="CL-102">
+          <TRDACC>
+            <RECORDS CurrencyId="RUR" RealAccount="TEST-002-R" ClearingCenterName="Учебный центр"/>
+          </TRDACC>
+        </BANKACC>
+      </INFO>
+      <INFO InfoType="Учебные торговые счета">
+        <BANKACC BankAccId="DEMO001">
+          <TRDACC TrdAccDeposit="TEST-DEP-01">
+            <RECORDS TrdAccId="TRADE-01" TrdAccName="Учебный торговый счёт" TrdAccStatus="Активен"/>
+          </TRDACC>
+        </BANKACC>
+        <BANKACC BankAccId="DEMO002">
+          <TRDACC TrdAccDeposit="TEST-DEP-02">
+            <RECORDS TrdAccId="TRADE-02" TrdAccName="Второй учебный счёт" TrdAccStatus="Активен"/>
+          </TRDACC>
+        </BANKACC>
+      </INFO>
+    </FIRM>
+  </EQM20>
+</MICEX_DOC>

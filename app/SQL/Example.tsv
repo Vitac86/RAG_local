@@ -1,0 +1,7 @@
+﻿DatabaseName	SchemaName	TableName	ColumnName	DataType	IsNullable	IsPrimaryKey	RefSchema	RefTable	RefColumn	TableDescription	ColumnDescription
+Demo	dbo	Clients	ClientId	int	0	1				Клиенты	Уникальный номер клиента
+Demo	dbo	Clients	ClientCode	nvarchar(32)	0	0				Клиенты	Код клиента
+Demo	dbo	Orders	OrderId	int	0	1				Заявки	Номер заявки
+Demo	dbo	Orders	ClientId	int	0	0	dbo	Clients	ClientId	Заявки	Владелец заявки
+Demo	dbo	Orders	CreatedAt	datetime2(0)	0	0				Заявки	Дата и время создания
+Demo	dbo	Orders	Amount	decimal(19,4)	0	0				Заявки	Сумма в рублях
